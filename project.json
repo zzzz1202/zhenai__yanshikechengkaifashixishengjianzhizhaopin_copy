@@ -1,0 +1,16 @@
+{
+  "name": "演示-课程开发实习生/兼职招聘的副本",
+  "description": "",
+  "version": "1.0.0",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://surfer-modelling.cleword.cn/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://surfer.cleword.cn/#/system"
+  },
+  "cover": "https://static.cleword.cn/images/WHnDCOwsDA49R1SE0QXG3.png"
+}

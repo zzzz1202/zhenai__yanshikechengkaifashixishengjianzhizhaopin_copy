@@ -1,0 +1,44 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 招聘导入
+
+  内容:
+    - 图文:
+        图片: https://static.cleword.cn/images/Rcy5h8bfR25IAKa5MlLDu.png
+        文本: |
+          ## 我们招人啦！🤩
+          ### 「课程开发实习生&兼职」
+          ### 等你来挑战🎢
+          
+          
+          <点击屏幕进入下一页>
+
+   
+
+    - 图文:
+        图片: https://static.cleword.cn/images/7MIlFzDnZUIW0ofW-dTP_.png
+        文本: |
+          ## 这份工作要做什么呢？
+          What is this job ?
+
+    - 图文:
+        图片: https://static.cleword.cn/images/hYhaTKBuLzfs4pRbXQA5g.png
+        文本: |
+          ## 实习/兼职可以有哪些收获？
+          What can I get？
+
+    - 图文:
+        图片: https://static.cleword.cn/images/rMi4-d3FjHQksbOQYuiYs.png
+        文本: |
+          ## 如何获得实习机会？
+          How to get the opportunity？
+
+    - 文本: |
+          # ️🏃🏻‍♀赶紧去看看吧！🏃‍♂
+
+          
+    - 跳转: 01正文
+    
+    
+    
